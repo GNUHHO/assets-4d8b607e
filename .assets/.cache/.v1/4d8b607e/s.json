@@ -1,1 +1,1 @@
-{"run":"50653929207","url":"https://backgrounds-act-iron-influence.trycloudflare.com","port":"8080","health":"ok-200","restarts":0,"up":6730,"ts":1797792838,"status":"running","err":"ValueError: Peer id invalid: -1002963913486","next":"","next_ts":0}
+{"run":"50653929207","url":"https://backgrounds-act-iron-influence.trycloudflare.com","port":"8080","health":"ok-200","restarts":0,"up":7033,"ts":1797793141,"status":"running","err":"2026-12-20 18:57:50,560 - root - ERROR - [Plisio] Payment error: {}","next":"","next_ts":0}
